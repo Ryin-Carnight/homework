@@ -1,0 +1,92 @@
+@charset "utf-8";
+/* h1の色 */
+h1{
+	color: #FFEF6C;
+}
+body{
+	background-color: #1a1a1a;
+	color: #eee;
+}
+
+.know{
+	display: flex;
+	align-items: center;
+	margin: 10px 0;
+}
+
+.vshand{
+	display: flex;
+	align-items: center;
+	margin: 10px 0;
+}
+
+
+.how {
+    display: inline-block;
+	max-width: 0;
+	overflow: hidden;
+	white-space: nowrap;
+    opacity: 0;
+    margin-left: 15px;
+	transition: max-width 0.5s ease, opacity 0.3s ease;
+}
+
+	.know:has(#yesknow:checked) .good,
+    .know:has(#maybeknow:checked) .huh,
+    .know:has(#notknow:checked) .bad {
+        max-width: 1000px;
+        opacity: 1;
+    }
+
+.hand {
+    display: inline-block;
+	max-width: 0;
+	overflow: hidden;
+	white-space: nowrap;
+    opacity: 0;
+    margin-left: 15px;
+	transition: max-width 0.5s ease, opacity 0.3s ease;
+}
+
+	.vshand:has(#rock:checked) .rock,
+    .vshand:has(#scissors:checked) .scissors,
+    .vshand:has(#paper:checked) .paper {
+        max-width: 1000px;
+        opacity: 1;
+    }
+
+
+.buttons{
+    display: flex;
+    gap: 15px;
+}
+
+#result{
+    white-space: pre-wrap;
+}
+
+
+#you-win,
+#you-lose,
+#you-draw {
+    display: none;
+    position: fixed;
+    inset: 0;
+    align-items: center;
+    justify-content: center;
+    background: rgba(0, 0, 0, 0);
+    z-index: 100;
+    pointer-events: none;
+}
+
+#Ilose,
+#Iwin,
+#Idraw {
+    color: #FFFFFF;
+    font-size: 2.5rem;
+    font-weight: bold;
+    text-align: center;
+    max-width: 80%;
+    line-height: 1.6;
+    text-shadow: 0 0 12px rgba(255, 255, 255, 0.6);
+}
